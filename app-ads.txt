@@ -1,3 +1,4 @@
+vungle.com, 6a0ac5de51d3f160acc5f57d, DIRECT, c107d686becd2d77
 chartboost.com, 69df249cec730acc928080ec, DIRECT
 loopme.com, 20368, DIRECT, 6c8d5f95897a5a3b
 smaato.com, 1100004890, RESELLER, 07bcf65f187117b4
